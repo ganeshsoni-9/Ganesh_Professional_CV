@@ -2,6 +2,10 @@ import { motion } from "framer-motion";
 
 import project1 from "../assets/projects/project1.png";
 import project2 from "../assets/projects/project2.png";
+import project3 from "../assets/projects/project3.png";
+import project4 from "../assets/projects/project4.png";
+import project5 from "../assets/projects/project5.png";
+
 
 const projects = [
   {
@@ -11,6 +15,14 @@ const projects = [
     title: "EVENTS BOOKING PROJECT",
     live: "https://event-gsbookingzz.netlify.app/",
     images: [project1, project2],
+  },
+  {
+    number: "02",
+    category: "FEATURED",
+    tech: "React.js • Node.js • MONGODB • Express.js • FULLSTACK PROJECT",
+    title: "HOSPITAL MANAGEMENT PROJECT",
+    live: "https://hospital-managementzz.netlify.app/",
+    images: [project3, project4, project5],
   },
 ];
 
