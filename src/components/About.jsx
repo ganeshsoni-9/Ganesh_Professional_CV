@@ -109,7 +109,7 @@ export default function About() {
   </a>
 
   <a
-    href="/Ganesh soni CV.pdf"
+    href="\Ganesh soni CV.pdf.pdf"
     target="_blank"
     className="px-6 py-3 rounded-full border-2 border-white hover:bg-white hover:text-black duration-300 font-medium text-sm"
   >

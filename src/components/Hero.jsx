@@ -90,7 +90,7 @@ const Hero = () => {
             </a>
 
            <a
-  href="/Ganesh soni CV.pdf"
+  href="\Ganesh soni CV.pdf.pdf"
   target="_blank"
   rel="noopener noreferrer"
   className="border border-slate-700 hover:border-white px-8 py-3 rounded-lg font-bold transition"
