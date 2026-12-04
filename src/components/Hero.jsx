@@ -89,14 +89,17 @@ const Hero = () => {
               View Projects
             </a>
 
-           <a
-  href="\Ganesh soni CV.pdf.pdf"
+
+<a
+  href={`${import.meta.env.BASE_URL}Ganesh-Soni-CV.pdf`}
   target="_blank"
   rel="noopener noreferrer"
   className="border border-slate-700 hover:border-white px-8 py-3 rounded-lg font-bold transition"
 >
   View Resume
 </a>
+
+
 
           </div>
 
