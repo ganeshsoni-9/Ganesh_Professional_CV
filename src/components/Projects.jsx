@@ -24,7 +24,7 @@ const projects = [
     number: "02",
     category: "FEATURED",
     tech: "React.js • Node.js • MONGODB • Express.js • FULLSTACK PROJECT",
-    title: "HOSPITAL MANAGEMENT PROJECT",
+    title: "Inoviq Global Pvt ltd.",
     live: "https://inoviqglobal.com/",
     images: [project3, project4, project5],
   },
