@@ -1,10 +1,14 @@
+
 import { motion } from "framer-motion";
 
+// First Project - Original Images
 import project1 from "../assets/projects/project1.png";
 import project2 from "../assets/projects/project2.png";
-import project3 from "../assets/projects/project3.png";
-import project4 from "../assets/projects/project4.png";
-import project5 from "../assets/projects/project5.png";
+
+// Second Project - Latest Images
+import project3 from "../assets/project3.png";
+import project4 from "../assets/project4.png";
+import project5 from "../assets/project5.png";
 
 
 const projects = [
@@ -21,14 +25,18 @@ const projects = [
     category: "FEATURED",
     tech: "React.js • Node.js • MONGODB • Express.js • FULLSTACK PROJECT",
     title: "HOSPITAL MANAGEMENT PROJECT",
-    live: "https://hospital-managementzz.netlify.app/",
+    live: "https://inoviqglobal.com/",
     images: [project3, project4, project5],
   },
 ];
 
+
 export default function Projects() {
   return (
-    <section id="projects" className="bg-[#090909] text-white py-24 px-6">
+    <section
+      id="projects"
+      className="bg-[#090909] text-white py-24 px-6"
+    >
       <div className="max-w-7xl mx-auto">
 
         {/* Heading */}
@@ -44,17 +52,18 @@ export default function Projects() {
 
         {projects.map((project, index) => (
           <motion.div
-            key={index}
+            key={project.number}
             initial={{ opacity: 0, y: 70 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7 }}
             viewport={{ once: true }}
             whileHover={{ y: -6 }}
-            className="border border-gray-700 rounded-[40px] p-6 md:p-10"
+            className="border border-gray-700 rounded-[40px] p-6 md:p-10 mb-12"
           >
 
-            {/* TOP */}
+            {/* Project Details */}
             <div className="flex flex-col lg:flex-row justify-between gap-8">
+
               <div className="flex gap-8">
                 <h1 className="text-7xl md:text-8xl font-black text-gray-200 leading-none">
                   {project.number}
@@ -74,28 +83,34 @@ export default function Projects() {
               <a
                 href={project.live}
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 className="border border-gray-500 px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-black duration-300 self-start"
               >
                 LIVE PROJECT
               </a>
             </div>
 
-            {/* IMAGES (FIXED) */}
-            <div className="grid md:grid-cols-2 gap-6 mt-10">
-              <motion.img
-                whileHover={{ scale: 1.03 }}
-                src={project.images[0]}
-                alt="Project Screenshot 1"
-                className="rounded-3xl w-full h-[450px] object-cover"
-              />
+            {/* Project Images */}
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-10">
 
-              <motion.img
-                whileHover={{ scale: 1.03 }}
-                src={project.images[1]}
-                alt="Project Screenshot 2"
-                className="rounded-3xl w-full h-[450px] object-cover"
-              />
+              {project.images.map((image, imageIndex) => (
+                <motion.img
+                  key={imageIndex}
+                  whileHover={{ scale: 1.03 }}
+                  src={image}
+                  alt={`${project.title} - Screenshot ${imageIndex + 1}`}
+                  className={
+                    index === 0
+                      ? "rounded-3xl w-full h-[450px] object-cover"
+                      : `rounded-3xl w-full h-auto object-contain border border-gray-800 ${
+                          imageIndex === 2
+                            ? "md:col-span-2"
+                            : ""
+                        }`
+                  }
+                />
+              ))}
+
             </div>
 
           </motion.div>
